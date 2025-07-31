@@ -15,7 +15,7 @@ This project allows users to upload images and receive them back with labeled bo
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/your-username/yolo-object-detection-api.git
+git clone https://github.com/WOO-NAM-KR/yolo-object-detection-api.git
 cd yolo-object-detection-api
 ```
 
