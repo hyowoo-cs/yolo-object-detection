@@ -1,5 +1,7 @@
 # YOLO Object Detection API
 
+[![CI](https://github.com/hyowoo-cs/yolo-object-detection/actions/workflows/ci.yml/badge.svg)](https://github.com/hyowoo-cs/yolo-object-detection/actions/workflows/ci.yml)
+
 A lightweight object detection API built using FastAPI and OpenCV.  
 This project allows users to upload images and receive them back with labeled bounding boxes using YOLOv4.
 
