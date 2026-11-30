@@ -15,8 +15,8 @@ This project allows users to upload images and receive them back with labeled bo
 1. Clone this repository:
 
 ```bash
-git clone https://github.com/WOO-NAM-KR/yolo-object-detection-api.git
-cd yolo-object-detection-api
+git clone https://github.com/hyowoo-cs/yolo-object-detection.git
+cd yolo-object-detection
 ```
 
 2. Install the required dependencies:
